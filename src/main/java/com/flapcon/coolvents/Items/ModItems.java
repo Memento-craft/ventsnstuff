@@ -1,0 +1,20 @@
+package com.flapcon.coolvents.Items;
+
+import com.flapcon.coolvents.AirVentsMod;
+import net.minecraft.world.item.Item;
+import net.neoforged.bus.api.IEventBus;
+import net.neoforged.neoforge.registries.DeferredItem;
+import net.neoforged.neoforge.registries.DeferredRegister;
+
+public class ModItems {
+    public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(AirVentsMod.MODID);
+
+    public static final DeferredItem<Item> NOTAGUN = ITEMS.register("glock",
+            () -> new Item(new Item.Properties()));
+
+
+
+    public static void register(IEventBus eventBus) {
+        ITEMS.register(eventBus);
+    }
+}
