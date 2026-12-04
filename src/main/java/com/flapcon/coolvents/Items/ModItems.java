@@ -12,6 +12,9 @@ public class ModItems {
     public static final DeferredItem<Item> NOTAGUN = ITEMS.register("glock",
             () -> new Item(new Item.Properties()));
 
+    public static final DeferredItem<Item> LOLIPOP = ITEMS.register("loli",
+            () -> new Item(new Item.Properties()));
+
 
 
     public static void register(IEventBus eventBus) {

@@ -51,6 +51,7 @@ public class AirVentsMod {
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
         if (event.getTabKey() == CreativeModeTabs.FUNCTIONAL_BLOCKS){
             event.accept(ModItems.NOTAGUN);
+            event.accept(ModItems.LOLIPOP);
         }
     }
     // You can use SubscribeEvent and let the Event Bus discover methods to call
