@@ -1,6 +1,7 @@
 package com.flapcon.coolvents;
 
 import com.flapcon.coolvents.Items.ModItems;
+import com.flapcon.coolvents.blocks.ModBlocks;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -38,7 +39,10 @@ public class AirVentsMod {
     public static final Logger LOGGER = LogUtils.getLogger();
     public AirVentsMod(IEventBus modEventBus, ModContainer modContainer) {
         modEventBus.addListener(this::commonSetup);
+
         ModItems.register(modEventBus);
+        ModBlocks.register(modEventBus);
+
         NeoForge.EVENT_BUS.register(this);
         modEventBus.addListener(this::addCreative);
         modContainer.registerConfig(ModConfig.Type.COMMON, Config.SPEC);
