@@ -1,7 +1,6 @@
-package com.flapcon.coolvents.blocks;
+package com.flapcon.AirVentsMod.blocks;
 
-import com.flapcon.coolvents.AirVentsMod;
-import net.minecraft.world.level.block.Blocks;
+import com.flapcon.AirVentsMod.AirVentsMod;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredRegister;
 

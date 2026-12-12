@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "flapconsventsmod:item/glock"
+    "layer0": "airvents:item/glock"
   }
 }

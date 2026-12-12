@@ -1,6 +1,7 @@
-package com.flapcon.coolvents.Items;
+package com.flapcon.AirVentsMod.Items;
 
-import com.flapcon.coolvents.AirVentsMod;
+
+import com.flapcon.AirVentsMod.AirVentsMod;
 import net.minecraft.world.item.Item;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredItem;

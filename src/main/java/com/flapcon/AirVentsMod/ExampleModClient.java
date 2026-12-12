@@ -1,4 +1,4 @@
-package com.flapcon.coolvents;
+package com.flapcon.AirVentsMod;
 
 import net.minecraft.client.Minecraft;
 import net.neoforged.api.distmarker.Dist;

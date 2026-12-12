@@ -1,4 +1,4 @@
-package com.flapcon.coolvents;
+package com.flapcon.AirVentsMod;
 
 import java.util.List;
 
